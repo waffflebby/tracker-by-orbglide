@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General questions and ideas
+    url: https://github.com/waffflebby/tracker-by-orbglide/discussions
+    about: Ask questions and discuss ideas without opening a bug report.
+  - name: Private account support
+    url: https://tracker.orbglide.com/support
+    about: Use this when your request includes account or order information.
+  - name: Security or privacy report
+    url: https://tracker.orbglide.com/support
+    about: Never disclose vulnerabilities or personal information in a public issue.

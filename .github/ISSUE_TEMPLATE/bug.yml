@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible Tracker problem without sharing private order data.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not include email addresses, order numbers, tracking numbers, addresses, payment information, OAuth codes, or screenshots containing personal data.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Account or sign-in
+        - Inbox connection
+        - Order recognition
+        - Shipment updates
+        - Spending
+        - Ask
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What should Tracker have done?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: What happened instead?
+    validations:
+      required: true
+  - type: input
+    id: retailer
+    attributes:
+      label: Retailer or provider
+      placeholder: For example, Target, Gmail, Outlook, or UPS
+  - type: input
+    id: date
+    attributes:
+      label: Approximate date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Safe reproduction steps
+      placeholder: Describe the steps without including private account or order information.
+    validations:
+      required: true
