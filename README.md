@@ -2,6 +2,8 @@
 
 Your online order history, organized.
 
+_Status reviewed July 23, 2026._
+
 [Open Tracker](https://tracker.orbglide.com) · [Create an account](https://app.tracker.orbglide.com/sign-up) · [Sign in](https://app.tracker.orbglide.com/sign-in) · [Get support](https://tracker.orbglide.com/support)
 
 Tracker securely connects to supported inboxes, recognizes purchase and delivery emails, and turns them into one searchable order history. It is designed for people who buy across multiple retailers or email addresses and want a reliable answer to questions such as:
@@ -24,6 +26,8 @@ Tracker securely connects to supported inboxes, recognizes purchase and delivery
 | Agent access through MCP               | Planned                                      |
 
 Signing in with Google or Microsoft identifies your Tracker account. It does **not** connect or read the corresponding mailbox. Inbox access is a separate, explicit authorization.
+
+Tracker's live [Privacy Policy](https://tracker.orbglide.com/privacy), [Terms](https://tracker.orbglide.com/terms), and [Support](https://tracker.orbglide.com/support) pages are the controlling public documents.
 
 ## What this repository is
 

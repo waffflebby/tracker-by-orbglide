@@ -1,5 +1,7 @@
 # Frequently asked questions
 
+_Reviewed July 23, 2026._
+
 ## Do I need to connect an inbox to create an account?
 
 No. Anyone can create a Tracker account. Inbox connections are separate and optional.
@@ -8,6 +10,8 @@ No. Anyone can create a Tracker account. Inbox connections are separate and opti
 
 No. Google sign-in only identifies your Tracker account. Connecting Gmail is a separate authorization with a separate consent screen.
 
+The same separation applies to Microsoft sign-in and Outlook inbox access.
+
 ## Why can only some people connect Gmail right now?
 
 Tracker's Gmail integration uses a restricted read-only scope. Google must complete its review before the connection can be offered publicly. Existing approved test users can continue testing while that review is in progress.
@@ -15,6 +19,14 @@ Tracker's Gmail integration uses a restricted read-only scope. Google must compl
 ## Can Tracker modify my email?
 
 No. Tracker does not request permission to send, edit, label, archive, or delete Gmail or Outlook messages.
+
+## Does Tracker send my inbox or order history to an AI model?
+
+No. Raw messages, imported orders, connected inbox addresses, and stored inbox labels are not sent to the model. If Tracker cannot interpret a question locally, Cloudflare Workers AI receives the question you typed, current date, timezone, and the allowed search schema. Tracker applies the validated result to your data itself.
+
+## Does Tracker share tracking numbers?
+
+For eligible active shipments, Tracker may send the carrier and tracking number to Shippo to retrieve carrier events. It does not send the full purchase email, order contents, or payment details to Shippo.
 
 ## What does Tracker look for?
 

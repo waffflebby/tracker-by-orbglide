@@ -2,6 +2,8 @@
 
 This roadmap communicates direction, not fixed release dates.
 
+_Reviewed July 23, 2026._
+
 ## Available now
 
 - Public Tracker accounts
