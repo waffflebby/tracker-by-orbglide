@@ -2,9 +2,9 @@
 
 Your online order history, organized.
 
-_Status reviewed July 23, 2026._
+_Status reviewed August 21, 2026._
 
-[Open Tracker](https://tracker.orbglide.com) · [Create an account](https://app.tracker.orbglide.com/sign-up) · [Sign in](https://app.tracker.orbglide.com/sign-in) · [Get support](https://tracker.orbglide.com/support)
+[Open Tracker](https://tracker.orbglide.com) · [Create an account](https://app.tracker.orbglide.com) · [Developers](https://tracker.orbglide.com/developers) · [Get support](https://tracker.orbglide.com/support)
 
 Tracker securely connects to supported inboxes, recognizes purchase and delivery emails, and turns them into one searchable order history. It is designed for people who buy across multiple retailers or email addresses and want a reliable answer to questions such as:
 
@@ -22,10 +22,15 @@ Tracker securely connects to supported inboxes, recognizes purchase and delivery
 | Google, Microsoft, and Discord sign-in | Available                                    |
 | Gmail inbox connection                 | Limited while Google reviews the Gmail scope |
 | Outlook inbox connection               | Final testing                                |
+| Personal REST API (`orb_` keys)        | Available — [API docs](https://tracker.orbglide.com/developers/api) |
+| Remote MCP for agents                  | Available — [MCP docs](https://tracker.orbglide.com/developers/mcp) |
 | Mobile app and push notifications      | Planned                                      |
-| Agent access through MCP               | Planned                                      |
 
 Signing in with Google or Microsoft identifies your Tracker account. It does **not** connect or read the corresponding mailbox. Inbox access is a separate, explicit authorization.
+
+### Agents (MCP + API)
+
+Paste `https://app.tracker.orbglide.com/mcp` into Claude, Cursor, or Grok, sign in to Tracker, and approve read scopes. Scripts can use personal API keys from **Settings → Developers** (`Authorization: Bearer orb_…`). Agents query the purchase graph only — never Gmail credentials, never raw email by default.
 
 Tracker's live [Privacy Policy](https://tracker.orbglide.com/privacy), [Terms](https://tracker.orbglide.com/terms), and [Support](https://tracker.orbglide.com/support) pages are the controlling public documents.
 
@@ -49,5 +54,6 @@ Please do not post order numbers, tracking numbers, email addresses, screenshots
 3. Account authentication and mailbox authorization are separate.
 4. Provider access should be read-only and narrowly scoped.
 5. Automated answers should be grounded in the user's own verified order records.
+6. Agent access is permissioned and read-only — never a mailbox share.
 
 Tracker is an independent product and is not affiliated with or endorsed by the retailers and carriers it recognizes.

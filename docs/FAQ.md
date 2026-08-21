@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-_Reviewed July 23, 2026._
+_Reviewed August 21, 2026._
 
 ## Do I need to connect an inbox to create an account?
 
@@ -55,3 +55,8 @@ Private, user-authorized MCP access is planned. The goal is to let compatible ag
 ## Where should I get help?
 
 Use [GitHub Discussions](https://github.com/waffflebby/tracker-by-orbglide/discussions) for general questions. Use the [private support page](https://tracker.orbglide.com/support) for anything containing account or order information.
+
+## Can agents or AI tools access my orders?
+
+Yes, if you authorize them. Tracker exposes a read-only remote MCP endpoint and a personal REST API. Preferred path: paste `https://app.tracker.orbglide.com/mcp` into Claude, Cursor, or Grok, sign in to Tracker, and approve scopes. Advanced path: create an `orb_` API key in Settings → Developers. Agents never receive Gmail credentials and do not get raw email by default. Docs: [Developers](https://tracker.orbglide.com/developers).
+
